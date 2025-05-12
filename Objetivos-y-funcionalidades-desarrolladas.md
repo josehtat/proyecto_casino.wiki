@@ -1,4 +1,3 @@
-# Objetivos
 * Diseño de desarrollo modular y orientado a una fácil expansión
 * Uso de tecnologías y métodos de desarrollo modernos
 * Login y persistencia de datos
