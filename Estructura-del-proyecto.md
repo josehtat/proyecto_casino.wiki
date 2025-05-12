@@ -1,3 +1,4 @@
+```
 proyecto_casino/
 │
 ├── public/                   # Carpeta de ficheros estáticos construidos del frontend
@@ -33,3 +34,4 @@ proyecto_casino/
 ├── .env                      # Variables de entorno (no se sube al repo)
 ├── .envexample               # Ejemplo de variables de entorno
 └── README.md                 # Documentación del proyecto
+```
