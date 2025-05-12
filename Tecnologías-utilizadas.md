@@ -1,8 +1,8 @@
 # Tecnologías utilizadas
 ## Front end
 * HTML: Nuestro formulario de login y el juego principal son dos páginas HTML distintas. Esto tiene dos motivos de peso: 
-1. Separar los componentes del cliente en partes más separadas. Si bien podríamos haber implementado el login dentro del motor de juego (con sus dificultades ya que hay que hacer trucos porque Phaser3 no integra input de textos) nos parece más adecuado tener un login universal que pueda ser ampliado a la infinitud de librerías de login existentes.
-2. No ejecutar código del juego hasta tener una sesión. Esto nos permite controlar desde el juego si se ha hecho login y redirigir al usuario al login si es necesario. 
+  1. Separar los componentes del cliente en partes más separadas. Si bien podríamos haber implementado el login dentro del motor de juego (con sus dificultades ya que hay que hacer trucos porque Phaser3 no integra input de textos) nos parece más adecuado tener un login universal que pueda ser ampliado a la infinitud de librerías de login existentes.
+  2. No ejecutar código del juego hasta tener una sesión. Esto nos permite controlar desde el juego si se ha hecho login y redirigir al usuario al login si es necesario. 
 * CSS: Formato visual del login y adaptación del juego al 100% del navegador.
 * JavaScript: JS es el único lenguaje de programación utilizado en todo el proyecto, utilizado en el control del formulario del login y su llamada a la api del servidor, el juego en Phaser3 y el servidor en NodeJS-Express.
 * Phaser3: Este es nuestro motor de juego. Phaser3 es una opción muy cómoda, sobre todo si has utilizado antes otros motores como Unity. Phaser controla un tag html canvas y te permite controlar un sinfín de opciones de gráficos y físicas. Como en cualquier motor de juego hay que usarlo con cuidado, ya que es muy sencillo hacer bucles que se ejecuten 60 veces por segundo.
