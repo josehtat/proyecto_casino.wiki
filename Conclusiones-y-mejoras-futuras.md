@@ -1,0 +1,3 @@
+Pese a todos los desafíos que implica usar tantas tecnologías nuevas a la vez este ha sido un proyecto con el que hemos disfrutado mucho y aprendido tecnologías muy interesantes, especialmente Socket.io, es una librería que te facilita muchísimo todo lo involucrado con conexiones en tiempo real y nos parece que vale la pena estudiarla más a fondo. 
+## Mejoras futuras
+En el futuro nos encantaría pulir más el netcode y blindarlo. También añadir funcionalidades que no nos ha dado tiempo a implementar como el menú de gestión del usuario, una tienda de cosméticos y la posibilidad de mandar mensajes privados entre usuarios.
